@@ -22,4 +22,4 @@ unset SSH_ASKPASS
 ```
 
 ### What do all the parameters mean? ###
-[Default Configuration File](https://bitbucket.org/ybisk/hdpccg/wiki/Default%20Configuration%20File)
+[Default Configuration File](https://github.com/ybisk/CCG-Induction/wiki/Configuration)
