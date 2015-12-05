@@ -55,10 +55,10 @@ Command                                             |  Explanation
 ```longestTestSentence=100                           ```  |Longest allowable test sentence (else: right branch)
 ```testK=1                                           ```  |Number of parses to produces at test time         
 ```AUTO_TYPE=CCGBANK                                 ```  |CCGBANK vs CANDC auto files                       
-***AUTO Conversion***                            
+***AUTO Conversion***              |              
 ```AUTOFileToConvert=null```                              |Input file [1 auto per line] to convert           
 ```ConvertAUTO=TEX       ```                              |Format to convert AUTOs to                        
-***Knowledge Graph***
+***Knowledge Graph***    |
 ```hardBracketConstraints=false```                        |Use Hard Entity constraints when parsing          
 ```hardEntityNConstraints=false```                        |Use Hard Entity as N constraints when parsing     
 ```softBracketConstraints=true ```                        |Use Soft Entity constraints when scoring          
